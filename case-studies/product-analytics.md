@@ -4,7 +4,7 @@ Marina Amaral (Caju) · Product Lead & Co-founder · December 2026
 
 In Meza, people can mark a place as somewhere they want to go, have been, or love. Onboarding introduces those actions, but I wanted to know whether people found enough value to use them on their own.
 
-In our December analysis, **about 83% of people who started onboarding finished it within 24 hours. About 25% marked a place outside onboarding in that same window.** 
+In our December analysis, **about 83% of starters reached the onboarding completion event. About 25% went on to mark a place outside onboarding after that. Both figures use all starters and the same 24-hour window.** 
 
 Finishing setup told me people had made it through the flow. I wanted to see what they did once the flow stopped asking.
 
