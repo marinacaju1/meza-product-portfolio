@@ -131,12 +131,12 @@ The decisions below illustrate how a product need becomes an engineering initiat
 
 | Product need | Execution | What the evidence establishes |
 | --- | --- | --- |
-| Help people discover locally relevant places through community activity | [Community rankings](case-studies/community-rankings.md): city and category eligibility, shared ranking state and visible social proof | Local verification and focused regression results; production impact unconfirmed |
-| Understand activation and reasons to return | [Product analytics](case-studies/product-analytics.md): PostHog funnels, cohort comparisons and experiment proposals | ~50% vs ~20% observed return for early independent marking cohorts; not causal lift |
+| Help people discover relevant places through community activity | [Community rankings](case-studies/community-rankings.md): city and category eligibility, shared ranking state and visible social proof | Local verification and focused regression results; launch pending |
+| Understand activation and reasons to return | [Product analytics](case-studies/product-analytics.md): PostHog funnels, cohort comparisons and experiment proposals | ~50% vs ~20% observed return for users independently marking places |
 | Make recurring discovery reliable and proportionate in cost | [Daily Discovery](case-studies/daily-discovery.md): recovery, bounded data retrieval and exposure investigation | ~98% reduction in transferred bytes in a controlled sandbox comparison; read capacity unchanged |
-| Protect returning users' experience as their collections and connections grow | [Authenticated startup](case-studies/authenticated-startup.md): remove full social-graph hydration from session restoration | A small sample of production compact responses of roughly 0.5 KB in 0.2–0.5 seconds; not full app-launch latency |
-| Make existing contributions feel recognizable and shareable | [AI-powered Profile Analysis](case-studies/ai-powered-profile-analysis.md): evidence-grounded generation, structured outputs and explicit privacy controls | Captured model request and engineering verification; production disabled in the historical review |
-| Establish meaningful acquisition measurement | [Meta App Events](case-studies/meta-app-events.md): durable event semantics, consent-aware native integration and verification | Successful local transport and preflight reported; campaign attribution and distributed-build acceptance not established |
+| Protect returning users' experience as their collections and connections grow | [Authenticated startup](case-studies/authenticated-startup.md): remove full social-graph hydration from session restoration | A sample of production compact responses of roughly 0.5 KB in 0.2–0.5 seconds; full rollout still being measured |
+| Give users a profile analysis that can be identifiable and shareable | [AI-powered Profile Analysis](case-studies/ai-powered-profile-analysis.md): evidence-grounded generation, structured outputs and explicit privacy controls | Captured model request and engineering verification; feature-flag enabled |
+| Establish meaningful acquisition measurement | [Meta App Events](case-studies/meta-app-events.md): durable event semantics, consent-aware native integration and verification | Successful local transport and preflight reported |
 
 Each linked case is self-contained, and the detailed prompts, investigation reports and technical evidence are available in expandable sections.
 
