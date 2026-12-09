@@ -138,7 +138,7 @@ The decisions below illustrate how a product need becomes an engineering initiat
 | Make existing contributions feel recognizable and shareable | [AI-powered Profile Analysis](case-studies/ai-powered-profile-analysis.md): evidence-grounded generation, structured outputs and explicit privacy controls | Captured model request and engineering verification; production disabled in the historical review |
 | Establish meaningful acquisition measurement | [Meta App Events](case-studies/meta-app-events.md): durable event semantics, consent-aware native integration and verification | Successful local transport and preflight reported; campaign attribution and distributed-build acceptance not established |
 
-Each linked case is self-contained. The detailed prompts, investigation reports and technical evidence are available in expandable sections, not required reading to understand the decision.
+Each linked case is self-contained, and the detailed prompts, investigation reports and technical evidence are available in expandable sections.
 
 ## 6. Preparing for growth without losing discipline
 
@@ -172,7 +172,13 @@ The tools are not the strategy, but they increase my ability to execute it all t
 
 ---
 
-**Evidence and attribution:** This is a founder's retrospective, supported by my own account of the work, historical project documents, agent reports and saved analytical outputs. The detailed cases distinguish my decisions from agent recommendations and reported engineering results. I do not claim sole authorship of every implementation, independent reproduction of the historical tests, or causality from observational metrics. AI is helping me steer this ship, and I'm not in any way trying to hide that. 
+**Evidence and attribution:** This is my retrospective, supported by my own account of the work, historical project documents, agent reports and saved analytical outputs. 
+
+The detailed cases distinguish my decisions from agent recommendations and reported engineering results. 
+
+I do not claim sole authorship of every implementation, independent reproduction of the historical tests, or causality from observational metrics. 
+
+AI is helping me steer this ship, and I'm not in any way trying to hide that. 
 
 
 [Portfolio](https://www.marinacaju.com) · [LinkedIn](https://www.linkedin.com/in/marinaamaral/)
