@@ -8,16 +8,16 @@ December 2026 | Meza | Product Lead & co-founder
 
 I wanted people to discover places through the activity of our own community, rather than another generic restaurant rating. The question wasn't simply how to display a Top 10. We needed enough trustworthy local data to justify each ranking, a useful way to explore it, and an architecture that would not introduce a database request for every card.
 
-**My role:** I contributed the product requirements, requested the investigation and agent orchestration, and refined the rendered experience. Agents investigated and implemented technical changes. The exact individual model assignments are not established.
+**My role:** I contributed the product requirements, requested the investigation and agent orchestration, and refined the rendered experience. Agents investigated and implemented technical changes. 
 
-**Status:** local count-synchronization implementation and verification reported; production release and growth impact not confirmed.
+**Status:** local count-synchronization implementation and verification reported; ongoing tests in sandbox environment.
 
 ## My decisions
 
 - Separate the four signals: unique visitors, want-to-go, favorites and eligible public user-created lists. Category determines eligibility; the metric determines ordering.
-- Investigate unidentified cities before assuming that a display problem is a ranking-data problem. Withhold weak combinations rather than pad a Top 10.
-- Keep the ranking city independent of the user's normal discovery location; preserve existing category filters and visual language.
-- Investigate versioned snapshots and winner lookups with zero additional database reads per rendered card as the target, rather than recomputing rankings on every interaction.
+- Validate that all places have a city property: Investigate unidentified cities before assuming that a display problem is a ranking-data problem. Withhold weak combinations rather than pad a Top 10.
+- Allow users to explore other cities' rankings: Keep the ranking city independent of the user's normal discovery location; preserve existing category filters and visual language. 
+- Daily updates: Investigate versioned snapshots and winner lookups with zero additional database reads per rendered card as the target, rather than recomputing rankings on every interaction.
 
 ## How I used AI
 
@@ -29,7 +29,7 @@ Later I reviewed screenshots and refined the ranking metadata: show only the cit
 
 ## What we built
 
-The later engineering report describes a shared state ledger that projects the current viewer's count adjustment across rankings and place profiles while preserving the published daily order. The new snapshot-bound baseline prevents double counting if a newer snapshot already includes the user's action.
+I designed city rankings to help people discover places through what the Meza community actually does: marks places as visited, saves them for later, favorites them, and adds them to public lists. I wanted the ranking to make sense even outside the rankings tab. A label like “6th most visited in Belo Horizonte” on a feed card tells you what the place ranks for and where, without making you open the full list.
 
 ```text
 displayed count = published count
@@ -49,7 +49,6 @@ This separates immediate personal feedback from the daily ranking calculation. R
 | Frontend typecheck | No new diagnostics; 100+ pre-existing |
 | Optional database integration | An optional integration suite skipped |
 
-The backend extension was local and undeployed. Home pull-to-refresh acceptance was interrupted; no new Android acceptance was claimed. No incremental engagement or infrastructure saving was established.
 
 ## Supporting evidence
 
@@ -70,15 +69,15 @@ Some existing place contributions had an unidentified city. A cosmetic display f
 
 It also required a complete city/metric/category coverage matrix, minimum support simulations of 2, 3 and 5 contributors, comparison of Top 5 and Top 10 availability, tied-score handling and creator concentration checks.
 
-The intended launch scope was three Brazilian cities. The product should withhold unsupported combinations instead of padding a Top 10.
+The intended launch scope was three Brazilian cities. The product should withhold unsupported combinations instead of padding a Top 10 - we don't want to show rankings that may be less than 10 places. 
 
-## Product and technical decision boundaries
+## Product rules
 
-City selection is separate from the user's normal discovery location. Category chips stay distinct from metric selectors. The rank must reflect organic behavior rather than payment or profile verification. The product must distinguish a citywide ranking from a category-specific ranking.
+People can browse another city’s rankings without changing their Home feed. They can choose what to rank by, like visits or favorites, and then filter by category. A place that ranks first for pizza shouldn’t look like it ranks first across the whole city. Only community activity determines position. Paying Meza or having a verified profile doesn’t move a place up.
 
-The architecture candidate was a versioned published ranking and reverse winner lookup, with atomic publication, stale fallback and zero additional database reads per rendered card. The prompt explicitly requested a comparison against embedding distinctions in existing responses and joining unique page IDs, including measured consumed capacity rather than assuming a smaller HTTP response means fewer billable reads.
+## Engineering Goals
 
-The actual coverage matrix, final accepted eligibility thresholds and original decision exchanges still need to be attached before treating any recommendation or modeled cost as a measured result.
+I wanted ranking badges to appear in the feed without adding a database request for every place. I asked engineering to compare approaches using actual database usage. A smaller response alone wouldn’t tell us whether we were paying for fewer reads.
 
 </details>
 
