@@ -6,7 +6,7 @@ Hey, I'm Marina, but most people call me Caju. I'm a Product Lead and co-founder
 
 I use AI extensively to build software, but software engineering isn't the objective. It gives me the ability to investigate a product problem, understand the technical constraints, turn a decision into a working solution and verify what happens next.
 
-This is the story of how I've been building, operating and evolving a real consumer product: from its early launch and community growth to establishing the measurement, experimentation and operational foundations that make continuous improvement possible.
+This is the story of how I've been building, operating and evolving mobile app B2C: from its early launch and community growth to establishing the measurement, experimentation and operational foundations that make continuous improvement possible.
 
 | Discover nearby places | Organize places | Decide where to go |
 | :---: | :---: | :---: |
