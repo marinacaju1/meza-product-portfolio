@@ -1,6 +1,6 @@
 # Daily Discovery: what faster loading didn’t tell us
 
-*Marina Amaral (Caju) · Product Lead & Co-founder · October–December 2026
+Marina Amaral (Caju) · Product Lead & Co-founder · October–December 2026
 
 Daily Discovery gives people a small set of places to explore each day. When two people show interest in the same place, Meza can surface the match and help them make a plan. For any of that to happen, the feature has to load and people have to see it on Home. Those turned out to be two different problems.
 
